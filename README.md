@@ -8,7 +8,7 @@ Some things I've built:
 
 - **[Acerta](https://github.com/AyrtonSoler/ERPCopilot)**: an LLM copilot inside an ERP. LangGraph + MCP, the model
   never writes SQL, PostgreSQL row-level security, human-approved transactions, and a 134-case eval harness with
-  red-teaming (94% exact analytical answers, 0/25 successful attacks).
+  red-teaming (94% exact analytical answers, 0/25 successful attacks). [90-second demo](https://youtu.be/puRpk-OCiDM).
 - **[ML Lab](https://github.com/AyrtonSoler/ml-lab)**: a web lab to train models and watch them learn, from classic ML and
   CNNs to a small GPT-style transformer and RL agents. Each job runs in its own PyTorch process and streams live
   telemetry; any finished model exports as plain Python that reproduces its weights.
