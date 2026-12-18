@@ -9,6 +9,9 @@ Some things I've built:
 - **[Acerta](https://github.com/AyrtonSoler/ERPCopilot)**: an LLM copilot inside an ERP. LangGraph + MCP, the model
   never writes SQL, PostgreSQL row-level security, human-approved transactions, and a 134-case eval harness with
   red-teaming (94% exact analytical answers, 0/25 successful attacks).
+- **[ML Lab](https://github.com/AyrtonSoler/ml-lab)**: a web lab to train models and watch them learn, from classic ML and
+  CNNs to a small GPT-style transformer and RL agents. Each job runs in its own PyTorch process and streams live
+  telemetry; any finished model exports as plain Python that reproduces its weights.
 - **[Strata](https://github.com/AyrtonSoler/Strata)**: tells you which rental housing laws apply to an address on a
   given date, with every answer cited to its source. [Live demo](https://strata-jet-tau.vercel.app).
 - **[alphacore](https://github.com/AyrtonSoler/alphacore)**: the quant strategy and backtesting engine behind our 3rd
